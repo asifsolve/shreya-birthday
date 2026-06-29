@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Shreya 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Floating Background Decorations -->
+  <div class="bg-decorations" id="bgDecorations"></div>
+
+  <!-- Glowing Blobs -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1 class="hero-heading" id="heroHeading"></h1>
+      <p class="hero-sub">You make the world a little brighter just by being in it.</p>
+
+      <!-- Profile Image -->
+      <div class="image-wrapper">
+        <div class="image-ring"></div>
+        <img src="shreya.jpg" alt="Shreya" class="hero-img" id="heroImg"
+             onerror="this.src='https://via.placeholder.com/260x260/ffd6e7/c084aa?text=Shreya+%F0%9F%8C%B8'" />
+      </div>
+
+      <!-- CTA Button -->
+      <button class="btn-surprise" id="btnSurprise" onclick="scrollToMystery()">
+        <span>Open Your Birthday Surprise</span>
+        <div class="btn-glow"></div>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===== MYSTERY BOX SECTION ===== -->
+  <section class="mystery-section" id="mysterySection">
+    <h2 class="section-heading">✨ Mystery Boxes ✨</h2>
+    <p class="section-sub">Click each box to reveal a special message just for you</p>
+
+    <div class="boxes-grid" id="boxesGrid">
+
+      <!-- Box 1 -->
+      <div class="gift-box" id="box1" onclick="openBox(1)">
+        <div class="box-inner">
+          <div class="box-lid">
+            <div class="ribbon-h"></div>
+            <div class="ribbon-v"></div>
+            <div class="bow">
+              <div class="bow-left"></div>
+              <div class="bow-right"></div>
+              <div class="bow-center"></div>
+            </div>
+          </div>
+          <div class="box-body">
+            <div class="box-front"></div>
+          </div>
+          <div class="box-card" id="card1">
+            <div class="card-content">
+              <p>🌸</p>
+              <p><strong>Happy Birthday, Shreya!</strong></p>
+              <p>May your smile always stay as beautiful as it is today. Never stop shining.</p>
+            </div>
+          </div>
+        </div>
+        <div class="box-label">Box 1</div>
+      </div>
+
+      <!-- Box 2 -->
+      <div class="gift-box" id="box2" onclick="openBox(2)">
+        <div class="box-inner">
+          <div class="box-lid">
+            <div class="ribbon-h"></div>
+            <div class="ribbon-v"></div>
+            <div class="bow">
+              <div class="bow-left"></div>
+              <div class="bow-right"></div>
+              <div class="bow-center"></div>
+            </div>
+          </div>
+          <div class="box-body">
+            <div class="box-front"></div>
+          </div>
+          <div class="box-card" id="card2">
+            <div class="card-content">
+              <p>💖</p>
+              <p>You deserve happiness, peace, success, love, and endless laughter.</p>
+              <p>May every dream become reality.</p>
+            </div>
+          </div>
+        </div>
+        <div class="box-label">Box 2</div>
+      </div>
+
+      <!-- Box 3 -->
+      <div class="gift-box" id="box3" onclick="openBox(3)">
+        <div class="box-inner">
+          <div class="box-lid">
+            <div class="ribbon-h"></div>
+            <div class="ribbon-v"></div>
+            <div class="bow">
+              <div class="bow-left"></div>
+              <div class="bow-right"></div>
+              <div class="bow-center"></div>
+            </div>
+          </div>
+          <div class="box-body">
+            <div class="box-front"></div>
+          </div>
+          <div class="box-card" id="card3">
+            <div class="card-content">
+              <p>✨</p>
+              <p>The world became brighter the day you were born.</p>
+              <p>Keep spreading kindness wherever you go. You are truly special.</p>
+            </div>
+          </div>
+        </div>
+        <div class="box-label">Box 3</div>
+      </div>
+
+      <!-- Box 4 -->
+      <div class="gift-box" id="box4" onclick="openBox(4)">
+        <div class="box-inner">
+          <div class="box-lid">
+            <div class="ribbon-h"></div>
+            <div class="ribbon-v"></div>
+            <div class="bow">
+              <div class="bow-left"></div>
+              <div class="bow-right"></div>
+              <div class="bow-center"></div>
+            </div>
+          </div>
+          <div class="box-body">
+            <div class="box-front"></div>
+          </div>
+          <div class="box-card" id="card4">
+            <div class="card-content">
+              <p>🎂</p>
+              <p>I hope today brings countless smiles, beautiful surprises, lots of cake, and unforgettable memories.</p>
+              <p><strong>Happy Birthday!</strong></p>
+            </div>
+          </div>
+        </div>
+        <div class="box-label">Box 4</div>
+      </div>
+
+      <!-- Box 5 -->
+      <div class="gift-box" id="box5" onclick="openBox(5)">
+        <div class="box-inner">
+          <div class="box-lid">
+            <div class="ribbon-h"></div>
+            <div class="ribbon-v"></div>
+            <div class="bow">
+              <div class="bow-left"></div>
+              <div class="bow-right"></div>
+              <div class="bow-center"></div>
+            </div>
+          </div>
+          <div class="box-body">
+            <div class="box-front"></div>
+          </div>
+          <div class="box-card" id="card5">
+            <div class="card-content">
+              <p>❤️</p>
+              <p><strong>Dear Shreya,</strong></p>
+              <p>Always remember — You are appreciated. You are valued. You are amazing.</p>
+              <p>Stay exactly the wonderful person you are.</p>
+              <p><em>Happy Birthday once again!</em></p>
+            </div>
+          </div>
+        </div>
+        <div class="box-label">Box 5</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CELEBRATION OVERLAY ===== -->
+  <div class="celebration-overlay" id="celebrationOverlay">
+    <div class="celebration-content">
+      <div class="celebration-emoji">🎉</div>
+      <h2 class="celebration-title">HAPPY BIRTHDAY SHREYA 🎉</h2>
+      <p class="celebration-sub">May your life always be filled with happiness, love and beautiful moments.</p>
+      <div class="celebration-hearts" id="celebHearts"></div>
+    </div>
+  </div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>Made with ❤️ especially for Shreya</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
